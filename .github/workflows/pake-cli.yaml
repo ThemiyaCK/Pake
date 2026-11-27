@@ -152,6 +152,7 @@ jobs:
 
           if [ "$INPUT_NEW_WINDOW" == "true" ]; then
             ARGS+=("--new-window")
+            $args += "--password-autosave"
           fi
 
           if [ "$INPUT_MULTI_ARCH" == "true" ]; then
